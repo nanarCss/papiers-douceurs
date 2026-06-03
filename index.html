@@ -910,6 +910,118 @@ footer {
         font-size: 0.95rem;
     }
 }
+
+/* Agenda */
+.agenda {
+    text-align: center;
+}
+
+.agenda h2 {
+    font-size: 2.5rem;
+    margin-bottom: 50px;
+}
+
+.agenda-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 35px;
+    padding: 10px 20px 40px;
+    text-align: left;
+}
+
+.agenda-card {
+    background: #fff;
+    position: relative;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.07);
+    padding: 30px 30px 25px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='1' numOctaves='1' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.02'/%3E%3C/svg%3E");
+}
+
+.agenda-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 6px;
+    height: 100%;
+    background-color: var(--color-terra);
+}
+
+.agenda-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.agenda-card.complet::before {
+    background-color: var(--color-sage);
+}
+
+.agenda-date {
+    font-family: var(--font-accent);
+    font-size: 1.6rem;
+    color: var(--color-terra);
+    margin-bottom: 8px;
+}
+
+.agenda-card.complet .agenda-date {
+    color: var(--color-sage);
+}
+
+.agenda-titre {
+    font-family: var(--font-title);
+    font-size: 1.4rem;
+    font-weight: 700;
+    margin-bottom: 8px;
+    color: var(--color-text);
+}
+
+.agenda-details {
+    font-size: 1rem;
+    color: var(--color-text-light);
+    margin-bottom: 18px;
+    line-height: 1.5;
+}
+
+.agenda-badge {
+    display: inline-block;
+    font-size: 0.8rem;
+    font-family: var(--font-title);
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    padding: 4px 12px;
+    border-radius: 20px;
+}
+
+.agenda-badge.dispo {
+    background-color: rgba(174, 186, 162, 0.2);
+    color: #4a7a5a;
+    border: 1px solid rgba(174, 186, 162, 0.6);
+}
+
+.agenda-badge.complet {
+    background-color: rgba(214, 125, 96, 0.1);
+    color: var(--color-terra);
+    border: 1px solid rgba(214, 125, 96, 0.3);
+}
+
+.agenda-empty {
+    grid-column: 1 / -1;
+    text-align: center;
+    padding: 60px 20px;
+    color: var(--color-text-light);
+    font-style: italic;
+    font-size: 1.2rem;
+}
+
+.agenda-empty span {
+    display: block;
+    font-family: var(--font-accent);
+    font-size: 2rem;
+    color: var(--color-terra);
+    margin-bottom: 10px;
+}
     </style>
 </head>
 
@@ -919,6 +1031,7 @@ footer {
             <a href="#a-propos">Qui suis-je</a>
             <a href="#galerie">Créations</a>
             <a href="#ateliers">Ateliers</a>
+            <a href="#agenda">Agenda</a>
             <a href="#contact">Contact</a>
         </div>
         <div class="nav-actions">
@@ -1143,6 +1256,59 @@ footer {
         </section>
     </div>
 
+    <section id="agenda" class="agenda">
+        <h2 class="fade-in">Les prochains <span class="accent-text">Ateliers</span></h2>
+
+        <div class="agenda-grid">
+            <!-- ============================================================
+                 AGENDA — pour ajouter une date, copier un bloc .agenda-card
+                 Retirer la classe "complet" si des places sont disponibles
+                 ============================================================ -->
+
+            <div class="agenda-card fade-in">
+                <div class="tape"></div>
+                <div class="agenda-date">Samedi 12 juillet 2026</div>
+                <div class="agenda-titre">Atelier Scrapbooking — Thème Été</div>
+                <div class="agenda-details">
+                    🕑 14h00 – 16h00<br>
+                    📍 Chalon-sur-Saône (adresse communiquée à l'inscription)<br>
+                    👩‍🎨 6 places maximum · Matériel fourni · Boisson & gourmandise inclus
+                </div>
+                <span class="agenda-badge dispo">Places disponibles</span>
+            </div>
+
+            <div class="agenda-card complet fade-in" style="transition-delay: 0.1s;">
+                <div class="pin"></div>
+                <div class="agenda-date">Samedi 26 juillet 2026</div>
+                <div class="agenda-titre">Atelier Scrapbooking — Souvenirs de Vacances</div>
+                <div class="agenda-details">
+                    🕑 10h00 – 12h00<br>
+                    📍 Chalon-sur-Saône (adresse communiquée à l'inscription)<br>
+                    👩‍🎨 6 places maximum · Matériel fourni · Boisson & gourmandise inclus
+                </div>
+                <span class="agenda-badge complet">Complet</span>
+            </div>
+
+            <!-- Décommenter et remplir pour ajouter une date :
+            <div class="agenda-card fade-in">
+                <div class="tape alt"></div>
+                <div class="agenda-date">Samedi JJ mois AAAA</div>
+                <div class="agenda-titre">Atelier Scrapbooking — Thème</div>
+                <div class="agenda-details">
+                    🕑 HH:MM – HH:MM<br>
+                    📍 Chalon-sur-Saône<br>
+                    👩‍🎨 6 places maximum · Matériel fourni · Boisson & gourmandise inclus
+                </div>
+                <span class="agenda-badge dispo">Places disponibles</span>
+            </div>
+            -->
+        </div>
+
+        <div class="fade-in" style="text-align: center; margin-top: 10px;">
+            <a href="#reservation" class="btn">📩 Réserver ma place</a>
+        </div>
+    </section>
+
     <section class="testimonials">
         <h2 class="fade-in">Mots <span class="accent-text">Doux</span></h2>
         <div class="testimonial-container">
@@ -1168,28 +1334,13 @@ footer {
             <h2 class="fade-in">Écrivez-<span class="accent-text" style="color:var(--color-pink)">moi</span></h2>
             <p class="fade-in">Un projet en tête ? Une question sur mes ateliers à Chalon-sur-Saône ? N'hésitez pas à me laisser un petit mot.</p>
 
-            <div class="contact-form fade-in">
-                <form id="contact-form">
-                    <div class="form-group">
-                        <label for="name">Votre Nom</label>
-                        <input type="text" id="name" name="nom" class="form-control" required placeholder="ex: Juliette">
-                    </div>
-                    <div class="form-group">
-                        <label for="email">Votre Email</label>
-                        <input type="email" id="email" name="email" class="form-control" required placeholder="ex: juliette@email.com">
-                    </div>
-                    <div class="form-group">
-                        <label for="message">Votre Message</label>
-                        <textarea id="message" name="message" class="form-control" required placeholder="Parlez-moi de votre projet..."></textarea>
-                    </div>
-                    <!-- Honeypot anti-spam -->
-                    <div style="position: absolute; left: -9999px; opacity: 0; height: 0; width: 0; overflow: hidden;" aria-hidden="true">
-                        <label for="website">Ne pas remplir</label>
-                        <input type="text" id="website" name="website" tabindex="-1" autocomplete="off">
-                    </div>
-                    <button type="submit" class="btn" style="width: 100%;">Envoyer</button>
-                    <div id="form-feedback" style="display: none; margin-top: 20px; padding: 15px; border-radius: 4px; font-family: var(--font-title); font-size: 1.1rem; text-align: center; border: 1px dashed transparent; transition: all 0.3s ease;"></div>
-                </form>
+            <div class="contact-form fade-in" style="text-align: center; padding: 50px 40px;">
+                <p style="font-family: var(--font-accent); font-size: 2rem; color: var(--color-terra); margin-bottom: 10px;">Un message, une idée, un projet ?</p>
+                <p style="margin-bottom: 35px; font-size: 1.1rem;">Écrivez-moi directement par email, je vous réponds avec douceur dans les plus brefs délais.</p>
+                <a href="mailto:contact@papiers-douceurs.fr?subject=Message%20depuis%20le%20site%20Papiers%20%26%20Douceurs" class="btn" style="font-size: 1.1rem; padding: 15px 40px;">
+                    ✉️ &nbsp;Écrire un message
+                </a>
+                <p style="margin-top: 25px; font-size: 0.95rem; color: var(--color-text-light); font-style: italic;">contact@papiers-douceurs.fr</p>
             </div>
 
             <div class="social-links fade-in">
@@ -1237,61 +1388,7 @@ footer {
             const fadeElements = document.querySelectorAll('.fade-in');
             fadeElements.forEach(el => observer.observe(el));
 
-            // Formulaire de contact — affiche un message de confirmation simple
-            const contactForm = document.getElementById('contact-form');
-            const formFeedback = document.getElementById('form-feedback');
-            const submitBtn = contactForm.querySelector('button[type="submit"]');
-            const honeypot = document.getElementById('website');
 
-            contactForm.addEventListener('submit', async (e) => {
-                e.preventDefault();
-
-                if (honeypot && honeypot.value) {
-                    contactForm.reset();
-                    formFeedback.style.display = 'block';
-                    formFeedback.style.backgroundColor = 'rgba(232, 244, 235, 0.9)';
-                    formFeedback.style.borderColor = 'var(--color-sage)';
-                    formFeedback.style.color = '#2e5d3c';
-                    formFeedback.textContent = '✨ Merci ! Votre message a bien été envoyé avec douceur.';
-                    return;
-                }
-
-                submitBtn.disabled = true;
-                submitBtn.textContent = 'Envoi en cours...';
-                formFeedback.style.display = 'none';
-
-                const nom = document.getElementById('name').value;
-                const email = document.getElementById('email').value;
-                const message = document.getElementById('message').value;
-
-                try {
-                    const response = await fetch('/api/collections/messages/records', {
-                        method: 'POST',
-                        headers: { 'Content-Type': 'application/json' },
-                        body: JSON.stringify({ nom, email, message })
-                    });
-
-                    if (response.ok) {
-                        contactForm.reset();
-                        formFeedback.style.display = 'block';
-                        formFeedback.style.backgroundColor = 'rgba(232, 244, 235, 0.9)';
-                        formFeedback.style.borderColor = 'var(--color-sage)';
-                        formFeedback.style.color = '#2e5d3c';
-                        formFeedback.textContent = '✨ Merci ! Votre message a bien été envoyé avec douceur.';
-                    } else {
-                        throw new Error('Erreur de serveur');
-                    }
-                } catch (error) {
-                    formFeedback.style.display = 'block';
-                    formFeedback.style.backgroundColor = 'rgba(253, 236, 236, 0.9)';
-                    formFeedback.style.borderColor = 'var(--color-terra)';
-                    formFeedback.style.color = 'var(--color-terra)';
-                    formFeedback.textContent = '⚠️ Oups ! Une petite erreur est survenue. Veuillez réessayer.';
-                } finally {
-                    submitBtn.disabled = false;
-                    submitBtn.textContent = 'Envoyer';
-                }
-            });
         });
     </script>
 
