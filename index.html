@@ -1,0 +1,1303 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scrapbooking & Créations Papier à Chalon-sur-Saône (71) | Papiers & Douceurs</title>
+    <meta name="description"
+        content="Découvrez Papiers & Douceurs à Chalon-sur-Saône (71). Créations artisanales en papier, scrapbooking sur-mesure, albums photos, cartes de vœux et ateliers créatifs en Saône-et-Loire.">
+    <meta name="keywords"
+        content="scrapbooking, création papier, Chalon-sur-Saône, 71, Saône-et-Loire, atelier créatif, album photo personnalisé, faire-part, Bourgogne">
+    <meta name="author" content="Papiers & Douceurs">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:url" content="https://papiers-douceurs.fr">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1606760227091-3dd870d97f1d?w=1200&h=630&fit=crop">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Scrapbooking & Créations Papier à Chalon-sur-Saône (71) | Papiers & Douceurs">
+    <meta property="og:description"
+        content="Créations artisanales en papier, scrapbooking sur-mesure et ateliers créatifs en région chalonnaise.">
+
+    <!-- Schema.org JSON-LD LocalBusiness -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "Papiers & Douceurs",
+      "description": "Artiste spécialisée dans le scrapbooking et les créations en papier sur-mesure, proposant des albums photos, de la décoration et des ateliers créatifs.",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Chalon-sur-Saône",
+        "postalCode": "71100",
+        "addressRegion": "Saône-et-Loire",
+        "addressCountry": "FR"
+      },
+      "areaServed": ["Chalon-sur-Saône", "Saône-et-Loire", "Bourgogne"],
+      "priceRange": "€€"
+    }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Dancing+Script:wght@500;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>✂️</text></svg>">
+
+    <style>
+:root {
+    --color-ivory: #fdfbf7;
+    --color-pink: #f4e1e1;
+    --color-terra: #d67d60;
+    --color-sage: #aebaa2;
+    --color-gold: #d4af37;
+    --color-text: #4a423e;
+    --color-text-light: #7a6e67;
+    --font-title: 'Playfair Display', serif;
+    --font-accent: 'Dancing Script', cursive;
+    --font-body: 'Cormorant Garamond', serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Accessibilité: focus visible au clavier */
+:focus-visible {
+    outline: 2px dashed var(--color-terra);
+    outline-offset: 4px;
+}
+
+body {
+    background-color: var(--color-ivory);
+    color: var(--color-text);
+    font-family: var(--font-body);
+    font-size: 1.1rem;
+    line-height: 1.6;
+    overflow-x: hidden;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.05'/%3E%3C/svg%3E");
+}
+
+h1, h2, h3, h4 {
+    font-family: var(--font-title);
+    font-weight: 700;
+    color: var(--color-text);
+}
+
+.accent-text {
+    font-family: var(--font-accent);
+    color: var(--color-terra);
+    font-size: 2.5em;
+    font-weight: 500;
+}
+
+a {
+    text-decoration: none;
+    color: var(--color-terra);
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: var(--color-gold);
+}
+
+/* Navbar */
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background-color: rgba(253, 251, 247, 0.95);
+    backdrop-filter: blur(5px);
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    padding: 15px 40px;
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+}
+
+.nav-links {
+    grid-column: 2;
+    display: flex;
+    gap: 30px;
+}
+
+.nav-actions {
+    grid-column: 3;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.navbar .nav-btn {
+    display: inline-block;
+    padding: 8px 24px;
+    font-size: 0.95rem;
+    font-family: var(--font-body);
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    background-color: transparent;
+    color: var(--color-terra);
+    border: 1.5px solid var(--color-terra);
+    border-radius: 30px;
+    transition: all 0.4s ease;
+    text-decoration: none;
+    position: relative;
+    overflow: hidden;
+}
+
+.navbar .nav-btn span {
+    position: relative;
+    z-index: 2;
+}
+
+.navbar .nav-btn::before {
+    content: '';
+    position: absolute;
+    top: -10%;
+    left: -20%;
+    width: 140%;
+    height: 120%;
+    background-color: var(--color-terra);
+    border-radius: 20px 80px 30px 60px / 50px 20px 70px 40px;
+    transform: translateX(-100%) skewX(-15deg);
+    transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+    z-index: 1;
+}
+
+.navbar .nav-btn:hover {
+    color: var(--color-ivory);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(214, 125, 96, 0.2);
+}
+
+.navbar .nav-btn:hover::before {
+    transform: translateX(0) skewX(0deg);
+}
+
+.navbar a {
+    font-family: var(--font-title);
+    font-size: 1.1rem;
+    color: var(--color-text);
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.navbar a:hover {
+    color: var(--color-terra);
+}
+
+/* Scroll to top */
+.scroll-top {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 45px;
+    height: 45px;
+    background-color: var(--color-terra);
+    color: var(--color-ivory);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+    z-index: 900;
+}
+
+.scroll-top.visible {
+    opacity: 1;
+    visibility: visible;
+}
+
+.scroll-top:hover {
+    background-color: var(--color-text);
+    color: var(--color-ivory);
+    transform: translateY(-3px);
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 30px;
+    background-color: var(--color-terra);
+    color: var(--color-ivory);
+    font-family: var(--font-title);
+    font-size: 1.2rem;
+    border: none;
+    border-radius: 2px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 2px 2px 8px rgba(214, 125, 96, 0.3);
+    text-decoration: none;
+    position: relative;
+    overflow: hidden;
+}
+
+.btn::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+    transition: left 0.5s ease;
+}
+
+.btn:hover {
+    background-color: var(--color-text);
+    color: var(--color-ivory);
+    transform: translateY(-2px);
+    box-shadow: 2px 4px 12px rgba(74, 66, 62, 0.3);
+}
+
+.btn:hover::before {
+    left: 100%;
+}
+
+/* Effets Scrapbooking */
+.photo-frame {
+    background: #fff;
+    padding: 10px 10px 40px 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    position: relative;
+    transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='1' numOctaves='1' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.02'/%3E%3C/svg%3E");
+}
+
+.tape {
+    position: absolute;
+    top: -10px;
+    left: 50%;
+    transform: translateX(-50%) rotate(-3deg);
+    width: 100px;
+    height: 25px;
+    background-color: rgba(255, 255, 255, 0.5);
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+    backdrop-filter: blur(2px);
+    z-index: 2;
+    border: 1px solid rgba(255, 255, 255, 0.8);
+}
+
+.tape.alt {
+    transform: translateX(-50%) rotate(4deg);
+    background-color: rgba(244, 225, 225, 0.5);
+    width: 80px;
+    top: -5px;
+}
+
+.pin {
+    position: absolute;
+    top: 15px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 14px;
+    height: 14px;
+    background: radial-gradient(circle at 30% 30%, #fdfbf7, var(--color-gold));
+    border-radius: 50%;
+    box-shadow: 2px 4px 5px rgba(0, 0, 0, 0.2), inset 1px 1px 2px rgba(255, 255, 255, 0.8);
+    z-index: 3;
+}
+
+.pin::after {
+    content: '';
+    position: absolute;
+    width: 1px;
+    height: 10px;
+    background: #999;
+    top: 5px;
+    left: 6px;
+    z-index: -1;
+    transform: rotate(20deg);
+}
+
+/* Mise en page globale */
+section {
+    padding: 80px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+    position: relative;
+}
+
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 40px;
+}
+
+/* Hero */
+.hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding-top: 100px;
+    position: relative;
+}
+
+.hero::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 80vw;
+    height: 80vw;
+    max-width: 800px;
+    max-height: 800px;
+    background: radial-gradient(circle at center, rgba(244, 225, 225, 0.4) 0%, transparent 70%);
+    z-index: 0;
+    border-radius: 50%;
+}
+
+.hero-content {
+    max-width: 800px;
+    position: relative;
+    z-index: 10;
+}
+
+.hero h1 {
+    font-size: 4rem;
+    margin-bottom: 10px;
+    color: var(--color-text);
+    line-height: 1.1;
+}
+
+.hero .subtitle {
+    font-size: 1.5rem;
+    margin-bottom: 40px;
+    color: var(--color-text-light);
+    font-style: italic;
+}
+
+.hero-decor {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 1;
+}
+
+/* Formes asymétriques décoratives */
+.shape {
+    position: absolute;
+    border-radius: 50%;
+    opacity: 0.6;
+}
+
+.shape-1 {
+    top: 20%;
+    left: 10%;
+    width: 60px;
+    height: 60px;
+    background-color: var(--color-pink);
+    border-radius: 40% 60% 70% 30% / 40% 50% 60% 50%;
+}
+
+.shape-2 {
+    bottom: 20%;
+    right: 15%;
+    width: 80px;
+    height: 80px;
+    background-color: var(--color-sage);
+    border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%;
+}
+
+.shape-3 {
+    top: 30%;
+    right: 10%;
+    width: 40px;
+    height: 40px;
+    background-color: var(--color-terra);
+    border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%;
+}
+
+/* À propos */
+.about .container {
+    flex-direction: row-reverse;
+}
+
+.about-text {
+    flex: 1.2;
+    min-width: 300px;
+}
+
+.about-image {
+    flex: 1;
+    min-width: 300px;
+}
+
+.about-text h2 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+.about-text p {
+    margin-bottom: 20px;
+}
+
+.about-image {
+    position: relative;
+}
+
+.about-image .photo-frame {
+    transform: rotate(-3deg);
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+.about-image::before {
+    content: '';
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    right: -20px;
+    bottom: -20px;
+    background-color: var(--color-sage);
+    opacity: 0.2;
+    z-index: -1;
+    transform: rotate(2deg);
+}
+
+/* Papiers déchirés décoratifs */
+.scrap {
+    position: absolute;
+    z-index: -1;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.scrap-1 {
+    width: 150px;
+    height: 100px;
+    top: 50px;
+    left: -30px;
+    transform: rotate(15deg);
+    background-color: var(--color-terra);
+    opacity: 0.8;
+    clip-path: polygon(0% 5%, 5% 0%, 15% 4%, 25% 0%, 35% 6%, 45% 1%, 55% 4%, 65% 0%, 75% 5%, 85% 0%, 95% 4%, 100% 0%, 98% 15%, 100% 25%, 97% 35%, 100% 45%, 96% 55%, 100% 65%, 98% 75%, 100% 85%, 97% 95%, 100% 100%, 90% 98%, 80% 100%, 70% 96%, 60% 100%, 50% 95%, 40% 100%, 30% 97%, 20% 100%, 10% 96%, 0% 100%, 2% 85%, 0% 75%, 4% 65%, 0% 55%, 3% 45%, 0% 35%, 2% 25%, 0% 15%);
+}
+
+/* Galerie */
+.gallery {
+    text-align: center;
+    padding-bottom: 40px;
+}
+
+.gallery h2 {
+    font-size: 2.5rem;
+    margin-bottom: 50px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 40px;
+    padding: 20px;
+}
+
+.grid-item {
+    position: relative;
+    cursor: pointer;
+}
+
+.grid-item:nth-child(even) .photo-frame {
+    transform: rotate(2deg);
+}
+
+.grid-item:nth-child(odd) .photo-frame {
+    transform: rotate(-2deg);
+}
+
+.grid-item:nth-child(3n) .photo-frame {
+    transform: rotate(1deg);
+}
+
+.grid-item:hover .photo-frame {
+    transform: translateY(-10px) rotate(0deg) scale(1.02);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+    z-index: 10;
+}
+
+.grid-item .photo-frame {
+    height: 350px;
+    display: flex;
+    flex-direction: column;
+}
+
+.grid-item .placeholder-img {
+    flex-grow: 1;
+    background-color: #eee;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    position: relative;
+}
+
+.grid-item .placeholder-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.grid-item:nth-child(1) .placeholder-img { background-color: var(--color-pink); }
+.grid-item:nth-child(2) .placeholder-img { background-color: var(--color-sage); }
+.grid-item:nth-child(3) .placeholder-img { background-color: var(--color-terra); }
+.grid-item:nth-child(4) .placeholder-img { background-color: #e8dcc4; }
+.grid-item:nth-child(5) .placeholder-img { background-color: #c9b1a8; }
+.grid-item:nth-child(6) .placeholder-img { background-color: var(--color-gold); }
+
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(253, 251, 247, 0.95);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    padding: 20px;
+    text-align: center;
+}
+
+.grid-item:focus-within .overlay,
+.grid-item:hover .overlay {
+    opacity: 1;
+}
+
+.overlay h3 {
+    font-family: var(--font-accent);
+    font-size: 2.2rem;
+    color: var(--color-terra);
+    margin-bottom: 10px;
+}
+
+.caption {
+    font-family: var(--font-accent);
+    font-size: 1.5rem;
+    text-align: center;
+    margin-top: 15px;
+    color: var(--color-text);
+}
+
+/* Services */
+.services-wrapper {
+    background-color: rgba(244, 225, 225, 0.4);
+    border-top: 2px dashed rgba(122, 110, 103, 0.3);
+    border-bottom: 2px dashed rgba(122, 110, 103, 0.3);
+    position: relative;
+}
+
+.services {
+    padding: 80px 20px;
+}
+
+.services h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 50px;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+}
+
+.service-card {
+    background: #fff;
+    padding: 40px 30px;
+    text-align: center;
+    position: relative;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='1' numOctaves='1' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.02'/%3E%3C/svg%3E");
+}
+
+.service-card::before {
+    content: '';
+    position: absolute;
+    top: 6px;
+    left: 6px;
+    right: 6px;
+    bottom: 6px;
+    border: 1px solid var(--color-gold);
+    opacity: 0.4;
+    pointer-events: none;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+}
+
+.service-icon {
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+.service-card h3 {
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+    color: var(--color-terra);
+    font-family: var(--font-title);
+}
+
+/* Témoignages */
+.testimonials {
+    text-align: center;
+}
+
+.testimonials h2 {
+    font-size: 2.5rem;
+    margin-bottom: 50px;
+}
+
+.testimonial-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 40px;
+    padding: 20px;
+}
+
+.testimonial {
+    background: var(--color-ivory);
+    padding: 40px 30px 30px;
+    max-width: 450px;
+    position: relative;
+    box-shadow: 3px 5px 15px rgba(0, 0, 0, 0.06);
+    text-align: left;
+    border: 1px solid rgba(0, 0, 0, 0.02);
+}
+
+.testimonial:nth-child(1) {
+    transform: rotate(-2deg);
+}
+
+.testimonial:nth-child(2) {
+    transform: rotate(1deg);
+}
+
+.quote-mark {
+    font-family: var(--font-title);
+    font-size: 5rem;
+    color: var(--color-sage);
+    opacity: 0.3;
+    position: absolute;
+    top: -10px;
+    left: 10px;
+    line-height: 1;
+}
+
+.testimonial p {
+    font-style: italic;
+    margin-bottom: 20px;
+    position: relative;
+    z-index: 1;
+    font-size: 1.1rem;
+}
+
+.testimonial-author {
+    font-family: var(--font-accent);
+    font-size: 1.8rem;
+    color: var(--color-terra);
+    text-align: right;
+}
+
+/* Contact */
+.contact-wrapper {
+    background-color: var(--color-sage);
+    color: var(--color-ivory);
+    position: relative;
+    margin-top: 50px;
+}
+
+.contact {
+    padding-bottom: 80px;
+    padding-top: 80px;
+}
+
+.contact h2 {
+    color: var(--color-ivory);
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+.contact > p {
+    text-align: center;
+    margin-bottom: 50px;
+    color: var(--color-ivory);
+}
+
+.contact-form {
+    max-width: 600px;
+    margin: 0 auto;
+    background: #fff;
+    padding: 40px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    color: var(--color-text);
+    position: relative;
+    transform: rotate(-1deg);
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='1' numOctaves='1' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.02'/%3E%3C/svg%3E");
+}
+
+.contact-form::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 12px;
+    background: repeating-linear-gradient(-45deg,
+            rgba(214, 125, 96, 0.8),
+            rgba(214, 125, 96, 0.8) 15px,
+            rgba(244, 225, 225, 0.8) 15px,
+            rgba(244, 225, 225, 0.8) 30px);
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-family: var(--font-title);
+    font-weight: 700;
+}
+
+.form-control {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    background-color: #fcfcfc;
+    font-family: var(--font-body);
+    font-size: 1rem;
+    transition: border-color 0.3s;
+}
+
+.form-control:focus {
+    outline: none;
+    border-color: var(--color-sage);
+}
+
+textarea.form-control {
+    min-height: 150px;
+    resize: vertical;
+}
+
+.social-links {
+    text-align: center;
+    margin-top: 50px;
+}
+
+.social-links a {
+    display: inline-block;
+    margin: 0 15px;
+    font-size: 1.2rem;
+    color: var(--color-ivory);
+    font-family: var(--font-title);
+    border-bottom: 1px solid transparent;
+    padding-bottom: 2px;
+}
+
+.social-links a:hover, .social-links a:focus {
+    color: var(--color-gold);
+    border-bottom-color: var(--color-gold);
+    outline: none;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 30px 20px;
+    background-color: var(--color-text);
+    color: var(--color-ivory);
+    font-size: 0.9rem;
+}
+
+/* Animations d'apparition */
+.fade-in {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.fade-in.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+    .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .services-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+        font-size: 3rem;
+    }
+
+    .hero::before {
+        width: 100vw;
+        height: 100vw;
+    }
+
+    .about .container {
+        flex-direction: column;
+    }
+
+    .about-image .photo-frame {
+        transform: rotate(0);
+    }
+
+    section {
+        padding: 60px 20px;
+    }
+
+    .contact-form {
+        transform: rotate(0);
+        padding: 30px 20px;
+    }
+
+    .accent-text {
+        font-size: 2em;
+    }
+
+    .navbar {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        padding: 15px 10px;
+    }
+
+    .nav-links {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .nav-actions {
+        display: flex;
+        justify-content: center;
+        width: 100%;
+        margin-top: 5px;
+    }
+
+    .navbar a {
+        font-size: 0.95rem;
+    }
+}
+    </style>
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="nav-links">
+            <a href="#a-propos">Qui suis-je</a>
+            <a href="#galerie">Créations</a>
+            <a href="#ateliers">Ateliers</a>
+            <a href="#contact">Contact</a>
+        </div>
+        <div class="nav-actions">
+            <a href="#reservation" class="nav-btn"><span>Réserver</span></a>
+        </div>
+    </nav>
+
+    <div class="hero-decor">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+    </div>
+
+    <section class="hero fade-in">
+        <div class="hero-content">
+            <h1>Papiers & <span class="accent-text" style="display: block; margin-top: 10px;">Douceurs</span></h1>
+            <p class="subtitle">Créations artisanales en scrapbooking à <strong>Chalon-sur-Saône (71)</strong>.<br>Des
+                souvenirs façonnés avec amour, papier et poésie.</p>
+            <a href="#galerie" class="btn">Découvrir mes créations</a>
+        </div>
+    </section>
+
+    <section id="a-propos" class="about">
+        <div class="container">
+            <div class="about-text fade-in">
+                <h2><span class="accent-text" style="font-size: 3.5rem;">Qui suis-je ?</span></h2>
+                <p style="font-family: var(--font-accent); font-size: 1.8rem; color: var(--color-terra); margin-bottom: 15px; margin-top: 10px;">
+                    ✨ Bienvenue chez Papiers & Douceurs ✨</p>
+                <p>Je m'appelle <strong>Guillemette</strong> et je suis passionnée par les loisirs créatifs, le
+                    scrapbooking et les jolis moments de partage.</p>
+                <p>J'ai créé Papiers & Douceurs avec une envie simple : offrir un espace chaleureux où chacun peut
+                    prendre du temps pour soi, laisser parler sa créativité et partager un agréable moment.</p>
+                <p>Mon objectif est de proposer bien plus qu'un atelier créatif : une véritable parenthèse de douceur.
+                    Mes ateliers de scrapbooking se déroulent en petit comité, afin de favoriser les échanges, la
+                    détente et l'accompagnement personnalisé. Que vous soyez débutant(e) ou déjà passionné(e), vous êtes
+                    le ou la bienvenue.</p>
+                <p>Pendant deux heures, laissez libre cours à votre créativité autour d'un projet unique, tout en
+                    profitant d'une boisson et d'une gourmandise incluses. Chez Papiers & Douceurs, chaque atelier est
+                    une invitation à créer, partager et repartir avec de jolis souvenirs.</p>
+                <p style="text-align: center; font-size: 1.2rem; margin: 20px 0; color: var(--color-terra);">✨
+                    Créativité &nbsp;☕ Gourmandise &nbsp;🎁 Convivialité</p>
+                <p>Au plaisir de vous accueillir prochainement près de Chalon-sur-Saône pour partager ensemble de beaux
+                    moments créatifs.</p>
+                <div style="margin-top: 30px; text-align: right;">
+                    <span style="font-family: var(--font-accent); font-size: 2.5rem; color: var(--color-terra);">Guillemette</span><br>
+                    <span style="font-size: 0.9rem; color: var(--color-text-light);">✨ Fondatrice de Papiers & Douceurs ✨</span>
+                </div>
+            </div>
+            <div class="about-image fade-in">
+                <div class="photo-frame">
+                    <div class="tape alt"></div>
+                    <div class="placeholder-img"
+                        style="height: 350px; background-color: var(--color-pink); display: flex; align-items: center; justify-content: center;">
+                        <img src="https://images.unsplash.com/photo-1543584756-8f40a802e14f?w=800&q=80" alt="Création festive de Noël" loading="lazy">
+                    </div>
+                    <div class="caption">L'Artiste à l'œuvre</div>
+                </div>
+                <div class="scrap scrap-1"></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="galerie" class="gallery">
+        <h2 class="fade-in">Mes <span class="accent-text">Créations</span></h2>
+        <div class="grid">
+            <div class="grid-item fade-in">
+                <div class="photo-frame">
+                    <div class="tape"></div>
+                    <div class="placeholder-img">
+                        <svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="var(--color-ivory)" stroke-width="1.5">
+                            <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                            <circle cx="8.5" cy="8.5" r="1.5"></circle>
+                            <polyline points="21 15 16 10 5 21"></polyline>
+                        </svg>
+                    </div>
+                    <div class="overlay">
+                        <h3>Album Mariage</h3>
+                        <p>Reliure artisanale, détails dorés et dentelle.</p>
+                    </div>
+                    <div class="caption">Pour la vie</div>
+                </div>
+            </div>
+            <div class="grid-item fade-in" style="transition-delay: 0.1s;">
+                <div class="photo-frame">
+                    <div class="pin"></div>
+                    <div class="placeholder-img">
+                        <svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="var(--color-ivory)" stroke-width="1.5">
+                            <path d="M4 4h16v16H4z"></path>
+                            <path d="M4 14l5-5 5 5 6-6"></path>
+                        </svg>
+                    </div>
+                    <div class="overlay">
+                        <h3>Cartes de Vœux</h3>
+                        <p>Superpositions 3D et aquarelle délicate.</p>
+                    </div>
+                    <div class="caption">Petits mots</div>
+                </div>
+            </div>
+            <div class="grid-item fade-in" style="transition-delay: 0.2s;">
+                <div class="photo-frame">
+                    <div class="tape alt"></div>
+                    <div class="placeholder-img">
+                        <svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="var(--color-ivory)" stroke-width="1.5">
+                            <path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"></path>
+                            <line x1="7" y1="7" x2="7.01" y2="7"></line>
+                        </svg>
+                    </div>
+                    <div class="overlay">
+                        <h3>Home Déco</h3>
+                        <p>Cadres altérés et objets suspendus.</p>
+                    </div>
+                    <div class="caption">Doux foyer</div>
+                </div>
+            </div>
+            <div class="grid-item fade-in">
+                <div class="photo-frame">
+                    <div class="pin"></div>
+                    <div class="placeholder-img">
+                        <svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="var(--color-text)" stroke-width="1.5" style="opacity:0.3;">
+                            <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                            <line x1="8" y1="21" x2="16" y2="21"></line>
+                            <line x1="12" y1="17" x2="12" y2="21"></line>
+                        </svg>
+                    </div>
+                    <div class="overlay">
+                        <h3>Baby Scrapbook</h3>
+                        <p>Tons pastels et petites pochettes secrètes.</p>
+                    </div>
+                    <div class="caption">Bienvenue</div>
+                </div>
+            </div>
+            <div class="grid-item fade-in" style="transition-delay: 0.1s;">
+                <div class="photo-frame">
+                    <div class="tape"></div>
+                    <div class="placeholder-img">
+                        <svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="var(--color-ivory)" stroke-width="1.5">
+                            <path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                        </svg>
+                    </div>
+                    <div class="overlay">
+                        <h3>Carnet de Voyage</h3>
+                        <p>Reliure copte, tampons et pochettes tickets.</p>
+                    </div>
+                    <div class="caption">Explorations</div>
+                </div>
+            </div>
+            <div class="grid-item fade-in" style="transition-delay: 0.2s;">
+                <div class="photo-frame">
+                    <div class="pin"></div>
+                    <div class="placeholder-img">
+                        <svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="var(--color-ivory)" stroke-width="1.5">
+                            <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                        </svg>
+                    </div>
+                    <div class="overlay">
+                        <h3>Création Festive</h3>
+                        <p>Paillettes, étoiles et magie de Noël.</p>
+                    </div>
+                    <div class="caption">Célébrations</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="services-wrapper" id="ateliers">
+        <section class="services">
+            <h2 class="fade-in">Les <span class="accent-text" style="display:block;">Ateliers</span></h2>
+
+            <div class="fade-in" style="text-align: center; max-width: 800px; margin: 0 auto 50px;">
+                <p style="font-size: 1.2rem; margin-bottom: 20px;">Offrez-vous une parenthèse créative et gourmande dans
+                    une ambiance chaleureuse et conviviale. Chez Papiers & Douceurs, je vous accueille en petit comité
+                    pour partager un moment unique autour du scrapbooking, de la créativité et de la gourmandise.</p>
+
+                <ul style="list-style: none; display: inline-block; text-align: left; margin: 20px auto; padding: 30px 40px; background: #fff; box-shadow: 0 4px 15px rgba(0,0,0,0.05); border-radius: 4px; border: 1px dashed var(--color-sage);">
+                    <li style="margin-bottom: 12px;">✨ Atelier de 2 heures</li>
+                    <li style="margin-bottom: 12px;">✂️ Tout le matériel est fourni</li>
+                    <li style="margin-bottom: 12px;">☕ Boisson incluse</li>
+                    <li style="margin-bottom: 12px;">🍩 Gourmandise incluse</li>
+                    <li style="margin-bottom: 12px;">🎁 Petite surprise en fin d'atelier</li>
+                    <li style="margin-bottom: 0;">👩‍🎨 6 places maximum par session</li>
+                </ul>
+                <p style="margin-top: 20px; font-style: italic;">Que vous soyez débutant(e) ou passionné(e), chacun est le bienvenu.</p>
+                <div style="margin-top: 30px;" id="reservation">
+                    <a href="mailto:contact@papiers-douceurs.fr?subject=Réservation%20atelier%20Papiers%20%26%20Douceurs&body=Bonjour%20Guillemette%2C%0A%0AJe%20souhaite%20réserver%20une%20place%20pour%20un%20atelier.%0A%0AMon%20prénom%20%3A%20%0ANombre%20de%20places%20%3A%20%0ADisponibilités%20%3A%20%0A%0AMerci%20!" class="btn">📩 Réserver ma place par email</a>
+                    <p style="margin-top: 15px; font-size: 1rem; color: var(--color-text-light); font-style: italic;">Je vous répondrai dans les plus brefs délais pour confirmer votre inscription.</p>
+                </div>
+            </div>
+
+            <h3 class="fade-in" style="text-align: center; font-size: 2rem; margin: 60px 0 40px; font-family: var(--font-title); color: var(--color-text);">
+                Comment se déroule un atelier ?</h3>
+
+            <div class="services-grid">
+                <div class="service-card fade-in">
+                    <div class="service-icon">☕</div>
+                    <h3>Accueil gourmand</h3>
+                    <p>À votre arrivée, je vous accueille autour d'une boisson chaude ou fraîche accompagnée d'une
+                        gourmandise, afin de commencer ce moment dans une ambiance chaleureuse et conviviale.</p>
+                </div>
+                <div class="service-card fade-in" style="transition-delay: 0.1s;">
+                    <div class="service-icon">✂️</div>
+                    <h3>Deux heures de création</h3>
+                    <p>Pendant deux heures, je vous guide pas à pas dans la réalisation d'un projet de scrapbooking.
+                        Tout le matériel est fourni et chaque participant avance à son rythme, dans un cadre
+                        bienveillant et inspirant.</p>
+                </div>
+                <div class="service-card fade-in" style="transition-delay: 0.2s;">
+                    <div class="service-icon">💬</div>
+                    <h3>Un moment de partage</h3>
+                    <p>Les ateliers se déroulent en petit comité (6 personnes maximum) pour favoriser les échanges, les
+                        conseils et la convivialité.</p>
+                </div>
+                <div class="service-card fade-in" style="transition-delay: 0.3s;">
+                    <div class="service-icon">🎁</div>
+                    <h3>Petite surprise</h3>
+                    <p>Parce que j'aime soigner chaque détail, une petite attention vous attend à la fin de l'atelier
+                        pour prolonger ce joli moment créatif.</p>
+                </div>
+            </div>
+
+            <p class="fade-in" style="text-align: center; font-size: 1.4rem; margin-top: 50px; font-family: var(--font-accent); color: var(--color-terra);">
+                Au-delà d'un atelier de scrapbooking, Papiers & Douceurs vous invite à vivre une véritable parenthèse de douceur.</p>
+        </section>
+    </div>
+
+    <section class="testimonials">
+        <h2 class="fade-in">Mots <span class="accent-text">Doux</span></h2>
+        <div class="testimonial-container">
+            <div class="testimonial fade-in">
+                <span class="quote-mark">"</span>
+                <p>L'album de mariage que nous avons reçu est au-delà de nos espérances. Chaque page est une véritable
+                    œuvre d'art, pleine de délicatesse et de petits détails cachés. Merci infiniment !</p>
+                <div class="testimonial-author">- Sophie & Thomas</div>
+                <div class="tape alt"></div>
+            </div>
+            <div class="testimonial fade-in" style="transition-delay: 0.2s;">
+                <span class="quote-mark">"</span>
+                <p>J'ai participé à un atelier de création de cartes et j'ai adoré. L'ambiance était très chaleureuse,
+                    les explications claires, et je suis repartie avec de magnifiques créations.</p>
+                <div class="testimonial-author">- Marie L.</div>
+                <div class="pin"></div>
+            </div>
+        </div>
+    </section>
+
+    <div class="contact-wrapper">
+        <section id="contact" class="contact">
+            <h2 class="fade-in">Écrivez-<span class="accent-text" style="color:var(--color-pink)">moi</span></h2>
+            <p class="fade-in">Un projet en tête ? Une question sur mes ateliers à Chalon-sur-Saône ? N'hésitez pas à me laisser un petit mot.</p>
+
+            <div class="contact-form fade-in">
+                <form id="contact-form">
+                    <div class="form-group">
+                        <label for="name">Votre Nom</label>
+                        <input type="text" id="name" name="nom" class="form-control" required placeholder="ex: Juliette">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Votre Email</label>
+                        <input type="email" id="email" name="email" class="form-control" required placeholder="ex: juliette@email.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Votre Message</label>
+                        <textarea id="message" name="message" class="form-control" required placeholder="Parlez-moi de votre projet..."></textarea>
+                    </div>
+                    <!-- Honeypot anti-spam -->
+                    <div style="position: absolute; left: -9999px; opacity: 0; height: 0; width: 0; overflow: hidden;" aria-hidden="true">
+                        <label for="website">Ne pas remplir</label>
+                        <input type="text" id="website" name="website" tabindex="-1" autocomplete="off">
+                    </div>
+                    <button type="submit" class="btn" style="width: 100%;">Envoyer</button>
+                    <div id="form-feedback" style="display: none; margin-top: 20px; padding: 15px; border-radius: 4px; font-family: var(--font-title); font-size: 1.1rem; text-align: center; border: 1px dashed transparent; transition: all 0.3s ease;"></div>
+                </form>
+            </div>
+
+            <div class="social-links fade-in">
+                <!-- <a href="#">Instagram</a> -->
+                <!-- <a href="#">Pinterest</a> -->
+                <!-- <a href="#">Facebook</a> -->
+            </div>
+        </section>
+        <footer>
+            <p>&copy; 2026 Papiers & Douceurs - Scrapbooking & Créations en Saône-et-Loire (71).<br>Basé à Chalon-sur-Saône. Tous droits réservés.</p>
+        </footer>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Animations d'apparition au défilement
+            const scrollTopBtn = document.getElementById("scrollTop");
+            window.addEventListener("scroll", () => {
+                if (window.scrollY > 300) {
+                    scrollTopBtn.classList.add("visible");
+                } else {
+                    scrollTopBtn.classList.remove("visible");
+                }
+            });
+            scrollTopBtn.addEventListener("click", (e) => {
+                e.preventDefault();
+                window.scrollTo({ top: 0, behavior: "smooth" });
+            });
+
+            const observerOptions = {
+                root: null,
+                rootMargin: '0px',
+                threshold: 0.15
+            };
+
+            const observer = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, observerOptions);
+
+            const fadeElements = document.querySelectorAll('.fade-in');
+            fadeElements.forEach(el => observer.observe(el));
+
+            // Formulaire de contact — affiche un message de confirmation simple
+            const contactForm = document.getElementById('contact-form');
+            const formFeedback = document.getElementById('form-feedback');
+            const submitBtn = contactForm.querySelector('button[type="submit"]');
+            const honeypot = document.getElementById('website');
+
+            contactForm.addEventListener('submit', async (e) => {
+                e.preventDefault();
+
+                if (honeypot && honeypot.value) {
+                    contactForm.reset();
+                    formFeedback.style.display = 'block';
+                    formFeedback.style.backgroundColor = 'rgba(232, 244, 235, 0.9)';
+                    formFeedback.style.borderColor = 'var(--color-sage)';
+                    formFeedback.style.color = '#2e5d3c';
+                    formFeedback.textContent = '✨ Merci ! Votre message a bien été envoyé avec douceur.';
+                    return;
+                }
+
+                submitBtn.disabled = true;
+                submitBtn.textContent = 'Envoi en cours...';
+                formFeedback.style.display = 'none';
+
+                const nom = document.getElementById('name').value;
+                const email = document.getElementById('email').value;
+                const message = document.getElementById('message').value;
+
+                try {
+                    const response = await fetch('/api/collections/messages/records', {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify({ nom, email, message })
+                    });
+
+                    if (response.ok) {
+                        contactForm.reset();
+                        formFeedback.style.display = 'block';
+                        formFeedback.style.backgroundColor = 'rgba(232, 244, 235, 0.9)';
+                        formFeedback.style.borderColor = 'var(--color-sage)';
+                        formFeedback.style.color = '#2e5d3c';
+                        formFeedback.textContent = '✨ Merci ! Votre message a bien été envoyé avec douceur.';
+                    } else {
+                        throw new Error('Erreur de serveur');
+                    }
+                } catch (error) {
+                    formFeedback.style.display = 'block';
+                    formFeedback.style.backgroundColor = 'rgba(253, 236, 236, 0.9)';
+                    formFeedback.style.borderColor = 'var(--color-terra)';
+                    formFeedback.style.color = 'var(--color-terra)';
+                    formFeedback.textContent = '⚠️ Oups ! Une petite erreur est survenue. Veuillez réessayer.';
+                } finally {
+                    submitBtn.disabled = false;
+                    submitBtn.textContent = 'Envoyer';
+                }
+            });
+        });
+    </script>
+
+    <a href="#" class="scroll-top" id="scrollTop" aria-label="Remonter en haut">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 15l-6-6-6 6"/></svg>
+    </a>
+</body>
+
+</html>
